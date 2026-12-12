@@ -62,6 +62,7 @@ import ru.gildor.coroutines.okhttp.await
 import java.io.File
 import java.io.Reader
 import java.net.URLDecoder
+import java.nio.charset.StandardCharsets
 import java.nio.file.Files
 import java.nio.file.Path
 import java.nio.file.Paths
@@ -437,7 +438,8 @@ class WebDavService(
         private fun createHttpClient(settings: Settings): OkHttpClient {
             val authCache: Map<String, CachingAuthenticator> = ConcurrentHashMap()
             val credentials = Credentials(settings.username, settings.password)
-            val basicAuthenticator = BasicAuthenticator(credentials)
+            // UTF-8 should be used for basic auth encoding: https://datatracker.ietf.org/doc/html/rfc7617
+            val basicAuthenticator = BasicAuthenticator(credentials, StandardCharsets.UTF_8)
             val digestAuthenticator = DigestAuthenticator(credentials)
 
             // note that all auth schemes should be registered as lowercase!
