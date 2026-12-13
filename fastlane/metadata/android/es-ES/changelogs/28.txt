@@ -1,0 +1,1 @@
+Usar codificación UTF-8 para las credenciales de Basic Auth.

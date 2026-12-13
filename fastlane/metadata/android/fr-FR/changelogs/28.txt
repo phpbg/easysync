@@ -1,0 +1,1 @@
+Utilisation de l’encodage UTF-8 pour les identifiants Basic Auth.
