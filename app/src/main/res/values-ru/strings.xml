@@ -4,6 +4,8 @@
     <string name="advanced_sync_settings_activity_title">Настройки расширенной синхронизации</string>
     <string name="notification_missing_permissions_text">Пожалуйста предоставьте разрешения для синхронизации.</string>
     <string name="notification_missing_permissions_title">Синхронизация неуспешна</string>
+    <string name="notification_local_network_permission_title">Требуется разрешение на доступ к локальной сети</string>
+    <string name="notification_local_network_permission_text">Теперь Easy Sync требуется доступ к устройствам в локальной сети. Нажмите, чтобы открыть приложение.</string>
     <string name="notification_sync_error_text">Некоторые файлы не удалось синхронизировать должным образом</string>
     <string name="notification_sync_error_title">Синхронизация не удалась</string>
     <string name="notification_trial_over_title">Синхронизация остановлена</string>

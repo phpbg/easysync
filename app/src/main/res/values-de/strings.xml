@@ -5,6 +5,8 @@
     <string name="advanced_sync_settings_activity_title">Erweiterte Synchronisierungseinstellungen</string>
     <string name="notification_missing_permissions_text">Bitte erteilen Sie Berechtigungen, um die Synchronisation zu ermöglichen</string>
     <string name="notification_missing_permissions_title">Synchronisation fehlgeschlagen</string>
+    <string name="notification_local_network_permission_title">Berechtigung für lokales Netzwerk erforderlich</string>
+    <string name="notification_local_network_permission_text">Easy Sync benötigt jetzt Zugriff auf Geräte in Ihrem lokalen Netzwerk. Tippen Sie hier, um die App zu öffnen.</string>
     <string name="notification_sync_error_text">Einige Dateien konnten nicht ordnungsgemäß synchronisiert werden</string>
     <string name="notification_sync_error_title">Synchronisierung fehlgeschlagen</string>
     <string name="notification_trial_over_title">Synchronisation gestoppt</string>

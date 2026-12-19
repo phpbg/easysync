@@ -5,6 +5,8 @@
     <string name="advanced_sync_settings_activity_title">Configuración avanzada de sincronización</string>
     <string name="notification_missing_permissions_text">Por favor, concede permisos para permitir la sincronización</string>
     <string name="notification_missing_permissions_title">Error de sincronización</string>
+    <string name="notification_local_network_permission_title">Se requiere permiso para la red local</string>
+    <string name="notification_local_network_permission_text">Easy Sync ahora necesita acceso a los dispositivos de tu red local. Toca para abrir la aplicación.</string>
     <string name="notification_sync_error_text">Algunos archivos no se sincronizaron correctamente</string>
     <string name="notification_sync_error_title">Error de sincronización</string>
     <string name="notification_trial_over_title">Sincronización detenida</string>

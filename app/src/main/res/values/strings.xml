@@ -5,6 +5,8 @@
     <string name="notification_channel_id" translatable="false">1001</string>
     <string name="notification_missing_permissions_text">Please grant permissions to allow synchronization</string>
     <string name="notification_missing_permissions_title">Synchronization failed</string>
+    <string name="notification_local_network_permission_title">Local network permission required</string>
+    <string name="notification_local_network_permission_text">Easy Sync now needs access to devices on your local network. Tap to open the app.</string>
     <string name="notification_sync_error_text">Some files failed to sync properly</string>
     <string name="notification_sync_error_title">Synchronization failed</string>
     <string name="notification_trial_over_title">Synchronization stopped</string>

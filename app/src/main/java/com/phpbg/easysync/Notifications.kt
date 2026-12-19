@@ -33,7 +33,7 @@ import android.content.Intent
 import com.phpbg.easysync.ui.MainActivity
 
 enum class Notifications(val id: Int) {
-    MISSING_PERMISSIONS(1), TRIAL_EXPIRED(2)
+    MISSING_PERMISSIONS(1), TRIAL_EXPIRED(2), LOCAL_NETWORK_PERMISSION(3)
 }
 
 fun showNotification(

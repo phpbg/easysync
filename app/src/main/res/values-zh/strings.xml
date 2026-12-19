@@ -4,6 +4,8 @@
     <string name="advanced_sync_settings_activity_title">高级同步设置</string>
     <string name="notification_missing_permissions_text">请授予权限以允许同步</string>
     <string name="notification_missing_permissions_title">同步失败</string>
+    <string name="notification_local_network_permission_title">需要本地网络权限</string>
+    <string name="notification_local_network_permission_text">Easy Sync 现在需要访问本地网络中的设备。点击以打开应用。</string>
     <string name="notification_sync_error_text">一些文件未能正确同步</string>
     <string name="notification_sync_error_title">同步失败</string>
     <string name="notification_trial_over_title">同步停止</string>
