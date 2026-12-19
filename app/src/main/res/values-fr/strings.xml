@@ -52,7 +52,9 @@
     <string name="dav_settings_title">Paramètres DAV</string>
     <string name="dav_settings_url_insecure">Cette URL n\'est pas sécurisée. Vos données pourront être interceptées. Vous devriez utiliser HTTPS.</string>
     <string name="permissions_activity_title">Permissions</string>
-    <string name="permissions_files_text">Pour fonctionner l\'application doit accéder à tous vos fichiers. Cliquez sur \"Suivant\" pour autoriser l\'accès.</string>
+    <string name="permissions_local_network_text">Si votre serveur DAV est hébergé sur votre réseau local, vous devez autoriser la connexion aux appareils à proximité. Cette permission n\'est requise que dans ce cas. Appuyez sur \"Suivant\" pour autoriser l\'accès.</string>
+    <string name="permissions_local_network_button">Suivant</string>
+    <string name="permissions_files_text">Pour fonctionner l\'application doit accéder à tous vos fichiers. Appuyez sur \"Suivant\" pour autoriser l\'accès.</string>
     <string name="permissions_files_button">Suivant</string>
     <string name="permissions_hibernation_text_11">Cette application fonctionnera en arrière plan. Pour cela, il faut indiquer à Android de ne pas révoquer les autorisations. Dans paramètres>Autorisations, décochez \"Supprimer les autorisations si l\'application n\'est pas utilisée\"</string>
     <string name="permissions_hibernation_text_12">Cette application fonctionnera en arrière plan. Pour cela, il faut indiquer à Android de ne pas révoquer les autorisations. Dans les paramètres, décochez \"Supprimer autorisations et libérer espace\"</string>
@@ -63,7 +65,7 @@
     <string name="permissions_doze_button">Suivant</string>
     <string name="permissions_notifications_text">Nous afficherons des notifications en cas de problème (par exemple si le serveur DAV est injoignable).</string>
     <string name="permissions_notifications_button">Suivant</string>
-    <string name="permissions_old_files_text">Pour fonctionner l\'application doit accéder à tous vos fichiers. Cliquez sur \"Suivant\" pour autoriser l\'accès.</string>
+    <string name="permissions_old_files_text">Pour fonctionner l\'application doit accéder à tous vos fichiers. Appuyez sur \"Suivant\" pour autoriser l\'accès.</string>
     <string name="permissions_old_files_button">Suivant</string>
     <string name="permissions_welcome">Easy sync synchronise votre téléphone avec votre serveur DAV.</string>
     <string name="permissions_next">Suivant</string>

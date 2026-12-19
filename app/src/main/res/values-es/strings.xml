@@ -52,6 +52,8 @@
         <item quantity="other">Prueba: quedan %d días</item>
     </plurals>
     <string name="permissions_activity_title">Permisos</string>
+    <string name="permissions_local_network_text">Si su servidor DAV se encuentra en su red local, deberá permitir la conexión a dispositivos cercanos. El permiso solo es necesario para servidores DAV en redes locales. Presiona \"Siguiente\" para continuar</string>
+    <string name="permissions_local_network_button">Siguiente</string>
     <string name="permissions_files_text">Para sincronizar tus archivos necesitamos acceso completo a tus archivos. Ve a configuración para habilitar el permiso</string>
     <string name="permissions_files_button">Configuración de archivos</string>
     <string name="permissions_hibernation_text_11">Como se ejecuta en segundo plano, necesitamos decirle a Android que no elimine los permisos. Ve a Configuración > Permisos y deshabilita \"Eliminar permisos si la aplicación no se usa\"</string>

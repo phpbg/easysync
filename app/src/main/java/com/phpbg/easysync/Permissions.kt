@@ -85,6 +85,13 @@ object Permissions {
         ))
     }
 
+    fun needLocalNetworkPermission(context: Context): Boolean {
+        return (Build.VERSION.SDK_INT >= 37 && isDenied(
+            context,
+            Manifest.permission.ACCESS_LOCAL_NETWORK
+        ))
+    }
+
     fun needOldStoragePermission(context: Context): Boolean {
         val perm = this.oldStoragePermissions.find {
             return isDenied(context, it)
@@ -99,7 +106,7 @@ object Permissions {
     suspend fun areOthersGranted(context: Context): Boolean {
         return !needNotificationPermission(context) && !needHibernationExclusion(context) && !needIgnoringBatteryOptimizations(
             context
-        )
+        ) && !needLocalNetworkPermission(context)
     }
 
     fun getMissingOldStoragePermissions(context: Context): List<String> {

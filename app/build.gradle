@@ -21,7 +21,7 @@ android {
         applicationId = "com.phpbg.easysync"
         minSdk = 29
         resourceConfigurations += ["en", "fr", "de", "ru", "es", "zh"]
-        targetSdk = 36
+        targetSdk = 37
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
             useSupportLibrary = true

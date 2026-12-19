@@ -40,6 +40,7 @@ import androidx.activity.viewModels
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.AppSettingsAlt
 import androidx.compose.material.icons.outlined.BatterySaver
+import androidx.compose.material.icons.outlined.Lan
 import androidx.compose.material.icons.outlined.Notifications
 import androidx.compose.material.icons.outlined.PermMedia
 import androidx.compose.material.icons.outlined.Sync
@@ -185,6 +186,18 @@ class PermissionsActivity : ComponentActivity() {
                                 packageName
                             )
                             activityLauncher.launch(intent)
+                        }
+                    )
+                    return@ThemeSurface
+                }
+                if (uiState.value.displayLocalNetworkPermission) {
+                    IconTextButtonScreen(
+                        icon = Icons.Outlined.Lan,
+                        text = stringResource(R.string.permissions_local_network_text),
+                        buttonText = stringResource(R.string.permissions_local_network_button),
+                        nextHandler = {
+                            viewModel.localNetworkPermissionAsked()
+                            requestPermissionLauncher.launch(arrayOf(Manifest.permission.ACCESS_LOCAL_NETWORK))
                         }
                     )
                     return@ThemeSurface

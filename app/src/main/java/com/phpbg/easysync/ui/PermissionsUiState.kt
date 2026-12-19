@@ -31,4 +31,5 @@ data class PermissionsUiState(
     val displayBatteryOptimization: Boolean = false,
     val displayNotificationsPermissions: Boolean = false,
     val displayOldStoragePermissions: Boolean = false,
+    val displayLocalNetworkPermission: Boolean = false,
 )

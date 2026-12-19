@@ -51,6 +51,8 @@
         <item quantity="other">试用期：剩余 %d 天</item>
     </plurals>
     <string name="permissions_activity_title">权限</string>
+    <string name="permissions_local_network_text">如果您的 DAV 服务器托管在局域网内，您需要允许连接到附近的设备。该权限仅在使用局域网 DAV 服务器时需要。按“下一步”继续</string>
+    <string name="permissions_local_network_button">下一步</string>
     <string name="permissions_files_text">为了同步文件，我们需要完全访问你的文件。转到设置启用该权限</string>
     <string name="permissions_files_button">文件设置</string>
     <string name="permissions_hibernation_text_11">后台运行时需要告诉 android 不要删除权限。转到设置>权限，禁用 \"如果未使用应用则删除权限\"</string>

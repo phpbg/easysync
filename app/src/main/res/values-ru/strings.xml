@@ -53,6 +53,8 @@
         <item quantity="other">Испытание: %d дней осталось</item>
     </plurals>
     <string name="permissions_activity_title">Разрешения</string>
+    <string name="permissions_local_network_text">Если ваш DAV-сервер находится в локальной сети, вам потребуется разрешить подключение к устройствам поблизости. Это разрешение нужно только для локальных DAV-серверов. Нажмите «Далее» для продолжения</string>
+    <string name="permissions_local_network_button">Далее</string>
     <string name="permissions_files_text">Для синхронизации ваших файлов нам необходим полный доступ к вашим файлам. Зайдите в настройки, чтобы включить разрешение</string>
     <string name="permissions_files_button">Настройки файлов</string>
     <string name="permissions_hibernation_text_11">Поскольку мы работаем в фоновом режиме, нам нужно указать Android чтобы он не удалял разрешения. Перейдите в «Настройки» > «Разрешения» и отключите «Удалять разрешения, если не используется».</string>

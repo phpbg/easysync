@@ -44,6 +44,7 @@ class PermissionsViewModel(application: Application) : AndroidViewModel(applicat
     private var hibernationExclusionAsked = false
     private var batteryOptimizationAsked = false
     private var notificationPermissionAsked = false
+    private var localNetworkPermissionAsked = false
     private var configurationLaunched = false
     private var welcomeDisplayed = false
 
@@ -61,6 +62,10 @@ class PermissionsViewModel(application: Application) : AndroidViewModel(applicat
 
     fun notificationPermissionAsked() {
         notificationPermissionAsked = true
+    }
+
+    fun localNetworkPermissionAsked() {
+        localNetworkPermissionAsked = true
     }
 
     fun welcomeDisplayed() {
@@ -117,11 +122,18 @@ class PermissionsViewModel(application: Application) : AndroidViewModel(applicat
             _uiState.update { uiState -> uiState.copy(displayNotificationsPermissions = false) }
         }
 
+        if (Permissions.needLocalNetworkPermission(context) && !localNetworkPermissionAsked) {
+            _uiState.update { uiState -> uiState.copy(displayLocalNetworkPermission = true) }
+        } else {
+            _uiState.update { uiState -> uiState.copy(displayLocalNetworkPermission = false) }
+        }
+
         return _uiState.value.displayWelcome
                 || _uiState.value.displayFilesPermission
                 || _uiState.value.displayOldStoragePermissions
                 || _uiState.value.displayNotificationsPermissions
                 || _uiState.value.displayBatteryOptimization
                 || _uiState.value.displayHibernationExclusion
+                || _uiState.value.displayLocalNetworkPermission
     }
 }

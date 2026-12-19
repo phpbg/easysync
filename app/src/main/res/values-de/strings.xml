@@ -52,6 +52,8 @@
         <item quantity="other">Testversion: %d Tage verbleibend</item>
     </plurals>
     <string name="permissions_activity_title">Berechtigungen</string>
+    <string name="permissions_local_network_text">Wenn Ihr DAV-Server sich in Ihrem lokalen Netzwerk befindet, müssen Sie die Verbindung zu Geräten in der Nähe zulassen. Die Berechtigung wird nur für lokale DAV-Server benötigt. Drücken Sie "Weiter", um fortzufahren</string>
+    <string name="permissions_local_network_button">Weiter</string>
     <string name="permissions_files_text">Um Ihre Dateien zu synchronisieren, benötigen wir vollen Zugriff auf Ihre Dateien. Gehen Sie zu den Einstellungen, um die Berechtigung zu aktivieren</string>
     <string name="permissions_files_button">Dateieinstellungen</string>
     <string name="permissions_hibernation_text_11">Da wir im Hintergrund laufen, müssen wir Android mitteilen, Berechtigungen nicht zu entfernen. Gehen Sie zu Einstellungen > Berechtigungen und deaktivieren Sie "Berechtigungen entfernen, wenn die App nicht verwendet wird"</string>

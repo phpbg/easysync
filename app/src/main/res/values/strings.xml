@@ -52,6 +52,8 @@
         <item quantity="other">Trial: %d days remaining</item>
     </plurals>
     <string name="permissions_activity_title">Permissions</string>
+    <string name="permissions_local_network_text">If your DAV server is hosted on your local network, you will have to allow connecting to nearby devices. The permission is only required for local network DAV servers. Press "Next" to proceed</string>
+    <string name="permissions_local_network_button">Next</string>
     <string name="permissions_files_text">In order to synchronize your files we need full access to your files. Go to settings to enable the permission</string>
     <string name="permissions_files_button">File settings</string>
     <string name="permissions_hibernation_text_11">As we run in the background, we need to tell android not to remove permissions. Go to Settings>Permissions and disable \"Remove permissions if app isn\'t used\"</string>
