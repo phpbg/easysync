@@ -48,7 +48,7 @@
       </SelectionState>
       <SelectionState runConfigName="androidTest">
         <option name="selectionMode" value="DROPDOWN" />
-        <DropdownSelection timestamp="2026-12-19T14:58:40.090750Z">
+        <DropdownSelection timestamp="2026-12-19T15:51:24.347164Z">
           <Target type="DEFAULT_BOOT">
             <handle>
               <DeviceId pluginId="LocalEmulator" identifier="path=/Users/sam/.android/avd/Android_16_36.avd" />

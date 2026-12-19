@@ -70,6 +70,7 @@ class PermissionsActivity : ComponentActivity() {
         }
         requestPermissionLauncher =
             registerForActivityResult(ActivityResultContracts.RequestMultiplePermissions()) { permissionResults ->
+                var openSettings = false
                 for (entry in permissionResults.entries) {
                     val permission = entry.key
                     val isGranted = entry.value
@@ -77,9 +78,16 @@ class PermissionsActivity : ComponentActivity() {
                         Log.d(TAG, "Permission $permission granted")
                     } else {
                         Log.d(TAG, "Permission $permission denied")
+                        if (!shouldShowRequestPermissionRationale(permission)) {
+                            openSettings = true
+                        }
                     }
                 }
-                computeOrRedirect()
+                if (openSettings) {
+                    openAppSettings()
+                } else {
+                    computeOrRedirect()
+                }
             }
     }
 
@@ -212,6 +220,12 @@ class PermissionsActivity : ComponentActivity() {
                 redirect()
             }
         }
+    }
+
+    private fun openAppSettings() {
+        val intent = Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS)
+        intent.data = Uri.fromParts("package", packageName, null)
+        activityLauncher.launch(intent)
     }
 
     private suspend fun redirect() {
