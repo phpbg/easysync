@@ -94,12 +94,14 @@ fully synced with your phone.
 1. Please be sure to disable battery optimization permission (it will be shown on home screen if
    required). Disabling battery optimization will not drain your battery. It will just enable
    immediate sync of file changes.
-2. You may also enable `Sync on cellular` and/or `Sync on battery` in `Synchronization settings` (
-   available from home screen).
+2. You may also enable `Sync on cellular` and/or `Sync on battery` in `Synchronization settings`
+   (available from home
+   screen).
 
 We suggest keeping `Sync on battery` enabled for immediate photo syncing.
-Disabling it means syncs will only happen while charging on AC power, at Android's discretion (
-usually at night), making the timing unreliable.
+Disabling it means syncs will only happen while charging on AC power, at Android's discretion
+(usually at night), making
+the timing unreliable.
 Even with `Sync on battery` enabled, EasySync should use very little battery.
 
 ### Changes on DAV server side are not immediately reflected
@@ -125,22 +127,28 @@ It should work with any DAV compliant server.
 
 | WebDAV Server                                                              | Preserves file creation timestamps | Notes                                                                                             |
 |----------------------------------------------------------------------------|------------------------------------|---------------------------------------------------------------------------------------------------|
-| [Nextcloud](https://nextcloud.com/files/)                                  | ✅ Yes                              |                                                                                                   |
-| [owncloud](https://owncloud.com/)                                          | ✅ Yes                              |                                                                                                   |
-| [SFTPGo](https://github.com/drakkan/sftpgo)                                | ✅ Yes                              |                                                                                                   |
-| [Apache](https://httpd.apache.org/docs/current/fr/mod/mod_dav.html)        | ❌ No                               |                                                                                                   | 
-| [Hacdias Webdav](https://github.com/hacdias/webdav)                        | ❌ No                               |                                                                                                   |
-| [Lighttpd](https://redmine.lighttpd.net/projects/lighttpd/wiki/Mod_webdav) | ❌ No                               | no etag support.                                                                                  |
-| [nginx](http://nginx.org/en/docs/http/ngx_http_dav_module.html)            | ❌ No                               | no etag support.                                                                                  |
-| [Photoprism](https://docs.photoprism.app/user-guide/sync/webdav/)          | ❓ Unknown                          | Photoprism reads photos creation timestamps from exif data, so it will display correct timestamps |
+| [Nextcloud](https://nextcloud.com/files/)                                  | ✅ Yes                             |                                                                                                   |
+| [owncloud](https://owncloud.com/)                                          | ✅ Yes                             |                                                                                                   |
+| [SFTPGo](https://github.com/drakkan/sftpgo)                                | ✅ Yes                             |                                                                                                   |
+| [Apache](https://httpd.apache.org/docs/current/fr/mod/mod_dav.html)        | ❌ No                              |                                                                                                   | 
+| [Hacdias Webdav](https://github.com/hacdias/webdav)                        | ❌ No                              |                                                                                                   |
+| [Lighttpd](https://redmine.lighttpd.net/projects/lighttpd/wiki/Mod_webdav) | ❌ No                              | no etag support.                                                                                  |
+| [nginx](http://nginx.org/en/docs/http/ngx_http_dav_module.html)            | ❌ No                              | no etag support.                                                                                  |
+| [Photoprism](https://docs.photoprism.app/user-guide/sync/webdav/)          | ❓ Unknown                         | Photoprism reads photos creation timestamps from exif data, so it will display correct timestamps |
 
 ## Supported WebDAV providers
 
 | WebDAV Provider                      | Preserves file creation timestamps | Notes                                                                                                                                           |
 |--------------------------------------|------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
-| [Inbox](https://www.inbox.eu)        | ❌ No                               | the remote folder must start with the username                                                                                                  |
-| [Mailbox](https://mailbox.org/)      | ❌ No                               | no etag support. Use https://office.mailbox.org/servlet/webdav.infostore as URL and /Userstore/<firstname lastname>/Documents as remote folder. |
-| [kDrive](https://www.infomaniak.com) | ❓ Unknown                          |                                                                                                                                                 |
+| [Inbox](https://www.inbox.eu)        | ❌ No                              | the remote folder must start with the username                                                                                                  |
+| [Mailbox](https://mailbox.org/)      | ❌ No                              | no etag support. Use https://office.mailbox.org/servlet/webdav.infostore as URL and /Userstore/<firstname lastname>/Documents as remote folder. |
+| [kDrive](https://www.infomaniak.com) | ❓ Unknown                         |                                                                                                                                                 |
+
+## Supported WebDAV libraries
+
+| WebDAV Provider                           | Preserves file creation timestamps | Notes |
+|-------------------------------------------|------------------------------------|-------|
+| https://github.com/messense/dav-server-rs | ✅ Yes                             |       |
 
 ## Sync is slow on Nextcloud
 
